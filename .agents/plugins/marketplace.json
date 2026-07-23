@@ -1,0 +1,21 @@
+{
+  "name": "codex-marketplace",
+  "interface": {
+    "displayName": "Codex Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "devopscli",
+      "source": {
+        "source": "url",
+        "url": "ssh://git@github.com/dsc6636926/eliops.git",
+        "ref": "codex/devopscli-portable"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
