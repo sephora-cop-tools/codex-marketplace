@@ -9,7 +9,7 @@
       "source": {
         "source": "url",
         "url": "ssh://git@github.com/dsc6636926/eliops.git",
-        "ref": "codex/devopscli-portable"
+        "ref": "main"
       },
       "policy": {
         "installation": "AVAILABLE",
