@@ -8,7 +8,7 @@
       "name": "devopscli",
       "source": {
         "source": "url",
-        "url": "ssh://git@github.com/dsc6636926/eliops.git",
+        "url": "https://github.com/dsc6636926/eliops.git",
         "ref": "main"
       },
       "policy": {
